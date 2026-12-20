@@ -1,0 +1,5 @@
+a=1 b=0
+sum=42
+AND=0 OR=1
+reg=1 integer=42 time=1 ns
+a=1 b=1 AND=1 OR=1
